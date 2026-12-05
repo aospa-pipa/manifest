@@ -21,11 +21,11 @@
 
   <!-- Frameworks -->
   <remove-project name="AOSPA/android_frameworks_av" />
-  <project path="frameworks/av" name="aospa-op12/android_frameworks_av" remote="aospa" />
+  <project path="frameworks/av" name="aospa-pipa/android_frameworks_av" remote="aospa" />
   <remove-project name="AOSPA/android_frameworks_base" />
-  <project path="frameworks/base" name="aospa-op12/android_frameworks_base" remote="aospa" />
+  <project path="frameworks/base" name="aospa-pipa/android_frameworks_base" remote="aospa" />
   <remove-project name="AOSPA/android_frameworks_native" />
-  <project path="frameworks/native" name="aospa-op12/android_frameworks_native" remote="aospa" />
+  <project path="frameworks/native" name="aospa-pipa/android_frameworks_native" remote="aospa" />
   <remove-project name="platform/frameworks/proto_logging" />
   <project path="frameworks/proto_logging" name="aospa-pipa/android_frameworks_proto_logging" remote="aospa" />
 
