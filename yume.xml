@@ -46,8 +46,6 @@
   <remove-project name="AOSPA/android_packages_apps_ThemePicker" />
   <project path="packages/apps/ThemePicker" name="aospa-pipa/android_packages_apps_ThemePicker" remote="aospa" />
   <project path="packages/apps/Updater" name="aospa-pipa/android_packages_apps_Updater" remote="aospa" />
-  <remove-project name="platform/packages/providers/DownloadProvider" />
-  <project path="packages/providers/DownloadProvider" name="aospa-pipa/android_packages_providers_DownloadProvider" remote="aospa" />
   <remove-project name="AOSPA/android_packages_resources_devicesettings" />
   <project path="packages/resources/devicesettings" name="aospa-op12/android_packages_resources_devicesettings" remote="aospa" />
 
